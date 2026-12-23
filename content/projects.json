@@ -133,9 +133,9 @@
         "TypeScript",
         "React",
         "Cloudflare Workers",
-        "Database",
-        "Push notifications",
-        "Automated tests"
+        "a database",
+        "push notifications",
+        "automated tests"
       ],
       "image": "scholarship-matches.webp",
       "imageAlt": "List of scholarships that fit a sample profile, with filters for full funding and a card showing the days left before a deadline",

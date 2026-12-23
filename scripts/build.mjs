@@ -19,7 +19,7 @@ const inSection = (s) => projects.filter((p) => p.section === s);
 const featured = inSection("featured").map((p, i) => ({ ...p, color: p.color ?? Object.keys(COLORS)[i % 6] }));
 
 /* ---------- small helpers ---------- */
-const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]).replaceAll("Algiers 1", "Algiers&nbsp;1");
 const heading = (s) => esc(s).replace(/(\w)-(\w)/g, "$1&#8288;-&#8288;$2"); // keeps "third-year" on one line
 const rich = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
 const mark = (text, phrase, cls = "") => (phrase ? esc(text).replace(esc(phrase), () => `<mark${cls && ` class="${cls}"`}>${esc(phrase)}</mark>`) : esc(text));
@@ -116,7 +116,7 @@ ${script ? `<script src="${asset("quiz.js")}" defer></script>` : ""}
 /* ---------- home page ---------- */
 const summary = (p) => `<p class="summary">${mark(p.summary, p.highlight)}</p>`;
 const facts = (p) => (asList(p.facts).length ? `<ul class="facts">${asList(p.facts).map((f) => `<li>${rich(f)}</li>`).join("")}</ul>` : "");
-const more = (p) => `<a class="button" href="${pageOf(p)}">Read about ${esc(p.id === "study-sites" ? "the study sites" : p.title)}</a>`;
+const more = (p) => `<a class="button" href="${pageOf(p)}">Read how it works<span class="sr">: ${esc(p.title)}</span></a>`;
 const isStudy = (p) => p.id === "study-sites";
 
 function subjectCards(where) {
