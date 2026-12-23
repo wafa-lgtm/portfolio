@@ -1,0 +1,318 @@
+{
+  "projects": [
+    {
+      "id": "study-sites",
+      "title": "Study sites for third-year computer science",
+      "short": "Exam revision for my classmates",
+      "summary": "Reading an exercise next to its solution feels like studying, but you learn little from it. For each module, I gather the material, study it, and turn it into an interactive site with short lessons, colour, memory techniques and practice with explained answers. I use them for my own exams and share them with other students.",
+      "highlight": "you learn little from it",
+      "problem": [
+        "Slides and solved exercises look clear when you read them. In the exam you discover that you cannot write or explain them alone.",
+        "Some topics are also hard to practise. To run a server and a client, you first have to install old tools."
+      ],
+      "built": [
+        "Four sites so far, one for each module. Each one is designed around what its exam asks for: code to write, diagrams to draw, or ideas to explain.",
+        "The largest one, for Distributed Information Systems, lets you write Java or C and run a server and a client side by side in the browser."
+      ],
+      "howItWorks": [
+        "**You try first.** Hints and solutions stay hidden, or a lesson asks a question before it explains.",
+        "**Answers are explained.** In the information systems site, every option says why it is right or wrong.",
+        "**Mistakes come back.** Wrong answers return the same day or go to a review pile. Correct ones can return after 1, 3 and 7 days.",
+        "**Code runs on a simulated network.** The code lab reads the parts of Java and C used in our labs, runs the programs, and checks each mission with automatic tests."
+      ],
+      "myRole": "I found the problem, chose what each site should teach and how, and tested the result. The sites were made with AI assistance from the course material.",
+      "improve": [
+        "Only the code missions have automatic tests. I would like the other sites to have them too.",
+        "Progress is saved in one browser, so it does not follow you from a computer to a phone.",
+        "The code lab is a simulator. It does not cover everything a real machine does.",
+        "The sites are study aids and may contain mistakes, so they ask students to follow their teacher when something differs."
+      ],
+      "tags": [
+        "JavaScript",
+        "HTML and CSS",
+        "PHP and MySQL"
+      ],
+      "image": "dis-code-lab.webp",
+      "imageAlt": "Code lab of the distributed systems site: Java code on the left, a server and a client running on the right, with the result 15.0 and the messages they exchanged",
+      "gallery": [
+        {
+          "image": "dis-course.webp",
+          "alt": "Six coloured chapters: information systems, HTTP, sockets, RPC, CORBA and RMI, each with its number of lessons",
+          "caption": "Each chapter keeps its own colour."
+        },
+        {
+          "image": "ais-feedback.webp",
+          "alt": "A question after a wrong answer. Each of the four options has a sentence that says why it is right or wrong",
+          "caption": "Every option is explained, not only the right one."
+        }
+      ],
+      "status": "live",
+      "section": "featured",
+      "color": "yellow",
+      "order": 1
+    },
+    {
+      "id": "teach-me-cybersecurity",
+      "title": "Teach Me Cybersecurity",
+      "short": "Safe practice for beginners",
+      "summary": "Cybersecurity is hard to start alone. Courses are often pure theory, and practising on real systems without permission is illegal. This academy teaches beginners through short lessons and safe simulations in the browser, including how attackers think and how ethical hacking works.",
+      "highlight": "safe simulations in the browser",
+      "facts": [
+        "19 modules and 80 lessons",
+        "10 games",
+        "A simulated Linux terminal with 9 missions",
+        "Browser tests run on every update"
+      ],
+      "problem": "A beginner who wants to try security has two bad choices: courses with no practice, or practice that needs a prepared lab. Trying things on a real system without permission is not a choice at all, because it is illegal.",
+      "built": [
+        "An academy that runs entirely in the browser, on a computer or a phone, with no account.",
+        "It starts with ethics and the law, then goes through Linux, networks, cryptography, web security and defence. A certification roadmap links to the official exam sites and to free training."
+      ],
+      "howItWorks": [
+        "**Nothing real is attacked.** The terminal has its own invented files, users and network. The attack labs are simulations.",
+        "**Each attack is paired with its defence,** so learners understand both sides.",
+        "**Learners can run code.** Python and JavaScript run in a separate, time-limited space, so a mistake cannot freeze the page.",
+        "**Lessons are kept apart from the code.** They are text files, and a script checks them and turns them into pages."
+      ],
+      "myRole": "I decided what a beginner needs, in what order, and how practice could stay legal and safe. I built it with AI assistance and tested it.",
+      "improve": [
+        "The automatic tests use one browser engine only. I would add Safari and Firefox.",
+        "The tests show that pages work, not that every fact is still current. Certification details change often and need regular checks.",
+        "Progress stays in one browser unless you export it."
+      ],
+      "tags": [
+        "JavaScript",
+        "HTML and CSS",
+        "Python"
+      ],
+      "image": "academy-home.webp",
+      "imageAlt": "Home page of the academy: a lesson called Core Security Principles beside a cutaway padlock whose pins are set as lessons are finished",
+      "gallery": [
+        {
+          "image": "academy-terminal.webp",
+          "alt": "The simulated terminal showing failed logins from a pretend server, with a list of nine missions",
+          "caption": "A mission: find who tried to break into a pretend server."
+        },
+        {
+          "image": "academy-path.webp",
+          "alt": "Learning path where each module is drawn as a key, and each finished lesson cuts one tooth",
+          "caption": "Each module is a key. Each finished lesson cuts one tooth."
+        }
+      ],
+      "demo": "https://wafa-lgtm.github.io/",
+      "note": "The source is private.",
+      "status": "live",
+      "section": "featured",
+      "color": "green",
+      "order": 2
+    },
+    {
+      "id": "scholarshipos",
+      "title": "ScholarshipOS",
+      "short": "Scholarship dates and requirements",
+      "summary": "Scholarship information is spread across many official sites, and one missed deadline can cost a year. I built a private app that compares scholarships, exchanges and internships with my profile, checks official pages for new dates, and notifies me before deadlines.",
+      "highlight": "one missed deadline can cost a year",
+      "problem": "Each scholarship has its own site, its own dates and its own conditions. Some conditions are easy to miss, such as an exam, a fee or money you must show in advance. Reading everything again each week is slow, and a new date can still be missed.",
+      "built": [
+        "An app for my own applications. It works on a computer or a phone.",
+        "It matches requirements with a profile, compares opportunities side by side, puts every date in one calendar, and has tools for CVs and letters."
+      ],
+      "howItWorks": [
+        "**Unknown stays unknown.** If an official page does not state a condition, the app says so instead of guessing.",
+        "**It explains each match.** I can see which condition fits, which one blocks me, and which one I still have to check.",
+        "**It checks official pages on a timer,** nearest deadlines first. When it finds a new date, it shows the sentence where it found it.",
+        "**It sends a notification** before a deadline, a task or a document's expiry date."
+      ],
+      "myRole": "I am the first user. I listed what I needed for my own search, decided how the app should treat uncertain information, and tested it. I built it with AI assistance.",
+      "improve": [
+        "The page checker follows simple rules, so I still confirm what it finds. I would like it to handle more kinds of pages.",
+        "Notifications and the calendar need more testing on real phones.",
+        "The app is in English. An Arabic version is an idea for later."
+      ],
+      "tags": [
+        "TypeScript",
+        "React",
+        "Cloudflare Workers",
+        "Database",
+        "Push notifications",
+        "Automated tests"
+      ],
+      "image": "scholarship-matches.webp",
+      "imageAlt": "List of scholarships that fit a sample profile, with filters for full funding and a card showing the days left before a deadline",
+      "gallery": [
+        {
+          "image": "scholarship-compare.webp",
+          "alt": "Three invented scholarships compared side by side by country, deadline, eligibility and funding",
+          "caption": "Side-by-side comparison. The scholarships are invented for this picture."
+        },
+        {
+          "image": "scholarship-calendar.webp",
+          "alt": "Calendar page listing upcoming deadlines and tasks with the days left for each",
+          "caption": "Deadlines and tasks in one place, with sample data."
+        }
+      ],
+      "label": "Private app, shown with sample data",
+      "status": "private",
+      "section": "featured",
+      "color": "blue",
+      "order": 3,
+      "facts": [
+        "Requirement matching and side-by-side comparison",
+        "Calendar, CV and letter tools",
+        "Automated tests"
+      ]
+    },
+    {
+      "id": "moallemgrade",
+      "title": "MoallemGrade",
+      "short": "From marks on paper to Excel",
+      "summary": "Algerian teachers write marks on paper, then type them one by one into the Ministry's Excel file. MoallemGrade reads a photo of the marks, highlights the doubtful ones for checking, and saves them to a copy of the file. The teacher always decides, and the original is never changed.",
+      "highlight": "The teacher always decides",
+      "facts": [
+        "Arabic, right-to-left Windows app",
+        "166 automated tests"
+      ],
+      "problem": "Typing marks by hand is slow, and one wrong key changes a pupil's result. The official file also has formulas and a layout that must stay exactly as they are.",
+      "built": [
+        "A Windows app, fully in Arabic. It prints a mark sheet for each class, receives a photo from the teacher's phone, reads the marks and fills in a copy of the Excel file."
+      ],
+      "howItWorks": [
+        "**Colours show what to check.** Green is clear, yellow needs a look, and red is empty or not valid.",
+        "**The original file is safe.** The app writes only to a copy, makes a backup, and can undo a save. If the backup fails, it does not save.",
+        "**Several AI services can read the photo.** If one is busy, the app tries the next one.",
+        "**The phone needs no app.** The teacher scans a QR code and sends the photo over Wi-Fi."
+      ],
+      "myRole": "I found the problem, decided that nothing should be saved without a teacher's check, and tested the app outside development. That is how I found that a firewall blocked phone uploads and that some errors were hidden, and both were fixed. I built it with AI assistance.",
+      "improve": [
+        "I have not yet measured how well it reads handwritten lists, so every mark must be checked.",
+        "It needs to be tried by teachers in their normal work.",
+        "Photos are sent to outside AI services to be read. The Excel file stays on the computer."
+      ],
+      "tags": [
+        "Python",
+        "Flask",
+        "Cloudflare Workers"
+      ],
+      "image": "moallem-review.webp",
+      "imageAlt": "Review screen in Arabic: a mark sheet on one side and a table of marks on the other, with rows in green, yellow or red",
+      "gallery": [
+        {
+          "image": "moallem-sheet.webp",
+          "alt": "Arabic screen with a list of classes and a printable mark sheet with empty boxes for each pupil",
+          "caption": "The mark sheet to print, with invented pupils."
+        }
+      ],
+      "label": "Working prototype, development paused",
+      "note": "The source is private.",
+      "status": "paused",
+      "section": "featured",
+      "color": "pink",
+      "order": 4,
+      "caption": "The review screen. Pupils and marks are invented."
+    },
+    {
+      "id": "wordtrail",
+      "title": "Wordtrail",
+      "summary": "IELTS vocabulary practice from B2 to C1, started from words I was learning myself. 49 words, 72 short levels, games, voices and spaced review.",
+      "image": "wordtrail.webp",
+      "imageAlt": "Wordtrail home: an egg in a hilly landscape and the title Your trail from B2 to C1",
+      "demo": "https://wafa-lgtm.github.io/wordtrail/",
+      "code": "https://github.com/wafa-lgtm/wordtrail",
+      "status": "live",
+      "section": "more",
+      "order": 1
+    },
+    {
+      "id": "focusflow",
+      "title": "FocusFlow",
+      "summary": "A study planner with Pomodoro and deep-focus timers, statistics, an activity calendar and background sounds.",
+      "image": "focusflow.webp",
+      "imageAlt": "FocusFlow timer set to 25 minutes, with buttons for Pomodoro, Deep Work and Free modes",
+      "label": "Not public yet",
+      "status": "in-progress",
+      "section": "more",
+      "order": 2
+    },
+    {
+      "id": "pocket-scanner",
+      "title": "Pocket Scanner",
+      "summary": "Scan and convert documents in the browser, without uploading them to a processing server.",
+      "image": "pocket-scanner.webp",
+      "imageAlt": "Pocket Scanner home on a phone, with the button Scan an A4 document",
+      "demo": "https://wafa-lgtm.github.io/pocket-scanner/",
+      "code": "https://github.com/wafa-lgtm/pocket-scanner",
+      "status": "live",
+      "section": "more",
+      "order": 3
+    },
+    {
+      "id": "odoo-einvoice-check",
+      "title": "French e-invoicing check for Odoo 18 and 19",
+      "summary": "A read-only module that lists what would block electronic invoices. 16 automated tests.",
+      "code": "https://github.com/wafa-lgtm/odoo-l10n-fr-einvoice-check",
+      "status": "live",
+      "section": "business",
+      "order": 1
+    },
+    {
+      "id": "odoo-contract-analytics",
+      "title": "Contract analytics for Odoo 18",
+      "summary": "Carries a contract's analytic account onto its recurring invoices.",
+      "code": "https://github.com/wafa-lgtm/custom_contract_analytic",
+      "status": "live",
+      "section": "business",
+      "order": 2
+    },
+    {
+      "id": "invoicing-app",
+      "title": "Invoicing app",
+      "summary": "I contribute to an invoicing app built by a small team, designed to work online and offline.",
+      "label": "Team project",
+      "status": "private",
+      "section": "business",
+      "order": 3
+    }
+  ],
+  "subjects": [
+    {
+      "id": "distributed-information-systems",
+      "title": "Distributed Information Systems",
+      "summary": "Write Java or C, then run a server and a client in the browser. 38 lessons, 236 questions, 14 code missions, 4 timed papers.",
+      "image": "dis-code-lab.webp",
+      "imageAlt": "Code lab: Java code on the left, a server and a client running on the right, with the result 15.0",
+      "demo": "https://wafa-lgtm.github.io/dis-exam-revision/",
+      "code": "https://github.com/wafa-lgtm/dis-exam-revision",
+      "order": 1
+    },
+    {
+      "id": "advanced-web-development",
+      "title": "Advanced Web Development",
+      "summary": "JavaScript, jQuery, AJAX and PHP in short steps. Solutions stay hidden until you try.",
+      "image": "web-dev.webp",
+      "imageAlt": "Yellow lesson page called Find, wait, do, which explains JavaScript events with a doorbell",
+      "demo": "https://wafa-lgtm.github.io/web-dev-exam-revision/",
+      "code": "https://github.com/wafa-lgtm/web-dev-exam-revision",
+      "order": 2
+    },
+    {
+      "id": "administration-of-information-systems",
+      "title": "Administration of Information Systems",
+      "summary": "136 questions, every option explained, with diagrams to draw and compare.",
+      "image": "ais.webp",
+      "imageAlt": "Home page with five coloured exam parts: Chapter 1, MOT, BPMN, SWOT and Ishikawa",
+      "demo": "https://wafa-lgtm.github.io/ais-exam-revision/",
+      "code": "https://github.com/wafa-lgtm/ais-exam-revision",
+      "order": 3
+    },
+    {
+      "id": "human-computer-interaction",
+      "title": "Human-Computer Interaction (Java Swing)",
+      "summary": "Flashcards, fill-the-gap code and quizzes. Works offline.",
+      "image": "swing.webp",
+      "imageAlt": "Dark revision page with the title Final revision: don't re-read, test yourself, beside a memory trick",
+      "demo": "https://wafa-lgtm.github.io/swing-exam-revision/",
+      "code": "https://github.com/wafa-lgtm/swing-exam-revision",
+      "order": 4
+    }
+  ]
+}

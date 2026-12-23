@@ -1,0 +1,58 @@
+{
+  "approved": false,
+  "url": "https://wafa-lgtm.github.io/portfolio/",
+  "name": "Wafaa Berbache",
+  "description": "Wafaa Berbache is a third-year computer science student at the University of Algiers 1. She builds tools that help people learn.",
+  "intro": {
+    "title": "I'm Wafaa Berbache. I build tools that help people learn.",
+    "highlight": "help people learn",
+    "text": "I'm a third-year computer science student at the University of Algiers 1. I make exam revision sites for my classmates, a cybersecurity academy for beginners, and an app for learning IELTS vocabulary. Most of them began with a problem I had myself."
+  },
+  "howIWork": [
+    { "title": "Start from a real problem", "text": "Usually one I have myself." },
+    { "title": "Study it first", "text": "So I understand what I'm building." },
+    { "title": "Build with AI assistance", "text": "I decide what to build and how it should work, then I test the result." },
+    { "title": "Improve it", "text": "When something fails or confuses people." }
+  ],
+  "about": {
+    "facts": [
+      "Computer Science (ISIL track), University of Algiers 1. Expected graduation: 2027",
+      "External Relations, Open Source Club at my university",
+      "Member of a public speaking club",
+      "I'm also developing Sudaym, a small software studio I plan to grow after my degree"
+    ],
+    "skills": ["JavaScript", "Python", "HTML and CSS", "PHP and MySQL", "Odoo", "Git"]
+  },
+  "links": {
+    "github": "https://github.com/wafa-lgtm",
+    "linkedin": "https://www.linkedin.com/in/wafa-berbache-601b283a9/"
+  },
+  "email": "",
+  "cv": "",
+  "quiz": [
+    {
+      "question": "What connects most of my projects?",
+      "options": [
+        { "text": "They all use the same framework", "explanation": "No. Most of them use plain HTML, CSS and JavaScript, but the tools change with the problem." },
+        { "text": "They help people learn, and they start from a problem I know", "correct": true, "explanation": "Yes. I was revising for the same exams and learning the same words as the people who use them." },
+        { "text": "They were ordered by clients", "explanation": "No. I chose the problems, usually because I had them myself." }
+      ]
+    },
+    {
+      "question": "Why do my web development pages hide the solution at first?",
+      "options": [
+        { "text": "Because trying first teaches you more than reading the answer", "correct": true, "explanation": "Yes. Reading an exercise next to its solution feels like studying, but you learn little from it." },
+        { "text": "To make the page shorter", "explanation": "No. The space is not the reason. The hidden solution gives you time to try." },
+        { "text": "Because the solutions are not finished", "explanation": "No. The solutions are there. You open them after you try." }
+      ]
+    },
+    {
+      "question": "In MoallemGrade, who decides the final mark?",
+      "options": [
+        { "text": "The AI that reads the photo", "explanation": "No. It only suggests what it read. It can be wrong, so doubtful marks are highlighted." },
+        { "text": "The Excel file", "explanation": "No. The marks are saved to a copy of the file, and only after someone has checked them." },
+        { "text": "The teacher", "correct": true, "explanation": "Yes. Nothing is saved before the teacher has reviewed it." }
+      ]
+    }
+  ]
+}
