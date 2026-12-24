@@ -7,7 +7,7 @@ Read this file and `git log` first when resuming.
 - [x] DESIGN.md and content files
 - [x] Build script, validation and tests
 - [x] Home page and project pages
-- [ ] First deployment: the build works, but GitHub Pages must be switched on first (REPORT.md, part 2)
+- [ ] First deployment: GitHub Pages is on, publishing now
 - [x] Visual review, round 1
 - [x] Visual review, round 2
 - [x] Final checks and REPORT.md
