@@ -4,16 +4,9 @@
 
 **https://wafa-lgtm.github.io/portfolio/**
 
-**Not live yet.** The site is finished, and GitHub builds and tests it without errors. It cannot be published until you switch on GitHub Pages, and only you can do that.
+**Live since 24 December 2026.** Every push to `main` updates it.
 
 ## 2. What you must do
-
-**Put the site online (about one minute):**
-
-1. Open https://github.com/wafa-lgtm/portfolio/settings/pages
-2. Under **Build and deployment**, find **Source** and choose **GitHub Actions**.
-3. Open https://github.com/wafa-lgtm/portfolio/actions and click the first run in the list.
-4. Click **Re-run jobs**, then **Re-run all jobs**. After about two minutes the link works.
 
 **Hide your email address on GitHub:**
 
@@ -33,7 +26,7 @@ The first commit, which GitHub made when you created this repository, shows your
 
 ## 4. What I checked, and what I could not
 
-Tested on a local copy of the site, in Chromium:
+Tested in Chromium, on a local copy and then on the published site:
 
 - Every page at 360, 768 and 1440 pixels: nothing cut, no overflow, no broken picture
 - Two rounds of visual review, with five fixes each (see `PROGRESS.md`)
@@ -42,12 +35,12 @@ Tested on a local copy of the site, in Chromium:
 - A broken `projects.json`, and 17 other automatic tests. A mistake stops the build with a clear message
 - The steps in `HOW_TO_ADD_A_PROJECT.md`, with a sample project and a sample subject, then removed
 - Weight of the home page on first load: 270 to 420 KB, depending on the screen
+- The published site opens and matches the latest commit (`/portfolio/version.txt`)
 - Files and git history searched for secrets, private addresses, names and marks: only the email above
 - All seven live project sites open, and the eight code repositories exist and are public
 
 Not checked:
 
-- **The published site,** because it is not online yet
 - **The LinkedIn link and the GitHub pages in a browser:** the network here blocks them. Please click them once
 - **Safari, Firefox and a real phone**
 

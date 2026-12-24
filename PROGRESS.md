@@ -7,11 +7,11 @@ Read this file and `git log` first when resuming.
 - [x] DESIGN.md and content files
 - [x] Build script, validation and tests
 - [x] Home page and project pages
-- [ ] First deployment: GitHub Pages is on, publishing now
+- [x] First deployment
 - [x] Visual review, round 1
 - [x] Visual review, round 2
 - [x] Final checks and REPORT.md
-- [ ] Check the published site: it opens and matches the latest commit (`/portfolio/version.txt`)
+- [x] Check the published site: it opens and matches the latest commit (`/portfolio/version.txt`)
 
 ## Visual review, round 1: five weakest points
 
